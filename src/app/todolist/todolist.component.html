@@ -1,0 +1,18 @@
+<div class="background-top"></div>
+<div class="background"></div>
+<div class="background-bottom"></div>
+<div class="content">
+    <div class="card">
+        <div class="add-todo">
+            <input [(ngModel)]="todoText" type="text" placeholder="Todo eingeben">
+            <button type="submit" (click)="addTodo(todoText)">Todo hinzufügen</button>
+        </div>
+    </div>
+    <section class="todos" *ngFor="let todo of todos">
+        <div class="todo">
+            {{todo.title}}{{todo.done}}
+
+        </div>
+        <button type="submit" (click)="deleteTodo(todo)">Todo löschen</button>
+    </section>
+</div>

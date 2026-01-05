@@ -1,0 +1,114 @@
+.background-top {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+
+    height: 22vh;
+    background-color: rgb(135, 226, 196);
+    z-index: -1;
+
+    clip-path: ellipse(120% 70% at 50% 0%);
+}
+
+.background{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-color: rgb(103, 204, 170);
+    z-index: -2;
+
+}
+
+.background-bottom {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+
+    height: 22vh;
+    background-color: rgb(135, 226, 196);
+    z-index: -1;
+
+    clip-path: ellipse(120% 70% at 50% 100%);
+}
+
+.content{
+    position: relative;
+
+}
+
+.card {
+    width: fit-content;
+    max-width: 90vw;
+    margin: 80px auto 0;
+
+    background-color: rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    padding: 12px;
+}
+
+.add-todo {
+    display: flex;
+    gap: 20px;
+}
+
+
+.add-todo input {
+    flex: 1;
+    max-width: 180px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    outline: none;
+}
+
+.add-todo button {
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+}
+
+.add-todo button:hover {
+    scale: calc(108%);
+}
+
+.todos {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    padding: 10px 12px;
+
+    width: fit-content;
+    max-width: 90vw;
+    margin: 50px auto 0;
+    padding: 20px;
+
+    background-color: rgba(219, 77, 77, 0.8);
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    padding: 12px;
+
+    font-size: large;
+}
+
+.todos .todo{
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.todos button{
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+}
